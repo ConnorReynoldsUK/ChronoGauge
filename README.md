@@ -9,8 +9,7 @@ Connor Reynolds<sub>1</sub>, Joshua Colmer<sub>1</sub>, Hannah Rees<sub>2</sub>,
 <sub>4</sub>John Innes Centre, Norwich Research Park  
 <sub>5</sub>School of Biological Sciences, University of East Anglia  
 
-DOI: [10.1101/2024.10.28.620591](https://www.biorxiv.org/content/10.1101/2024.10.28.620591v1)
-https://doi.org/10.1038/s41467-025-62196-w
+DOI: https://doi.org/10.1038/s41467-025-62196-w
 
 
 ## Overview
