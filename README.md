@@ -1,6 +1,6 @@
 # ChronoGauge ensemble
 ### Work assocaciated with:
-## Machine learning models reveal environmental and genetic factors associated with the plant circadian clock
+## Machine learning models highlights environmental and genetic factors associated with the Arabidopsis circadian clock
 Connor Reynolds<sub>1</sub>, Joshua Colmer<sub>1</sub>, Hannah Rees<sub>2</sub>, Ehsan Khajouei<sub>1</sub>, Rachel Rusholme-Pilcher<sub>1</sub>, Hiroshi Kudoh<sub>3</sub>, Antony Dodd<sub>4</sub>, Anthony Hall<sub>1,5</sub>
 
 <sub>1</sub>Earlham Institute, Norwich Research Park  
@@ -10,6 +10,8 @@ Connor Reynolds<sub>1</sub>, Joshua Colmer<sub>1</sub>, Hannah Rees<sub>2</sub>,
 <sub>5</sub>School of Biological Sciences, University of East Anglia  
 
 DOI: [10.1101/2024.10.28.620591](https://www.biorxiv.org/content/10.1101/2024.10.28.620591v1)
+https://doi.org/10.1038/s41467-025-62196-w
+
 
 ## Overview
 ChronoGauge is a bagging-like ensemble model for circadian time (CT) estimation from transcriptome samples (e.g. RNA-seq, microarray). The model was developed specifically for use in the context of plant transcriptome data.
